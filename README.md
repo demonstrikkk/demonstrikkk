@@ -67,6 +67,30 @@ Lately, my work has been moving across four connected areas:
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3>🧾 Afterfact</h3>
+      <strong>Claim-level checks for AI answers.</strong>
+      <p>Paste an answer and Afterfact breaks it into atomic claims, checks each one against exact quotes stored from source revisions, and returns a deterministic verdict with the evidence behind it.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Focus-Claim_Verification-2F81F7?style=flat-square"/>
+        <img src="https://img.shields.io/badge/Verdict-Rule_Based-238636?style=flat-square"/>
+      </p>
+      <p><sub>Four clocks stay separate: when the answer was generated, when the source was published, when the fact changed, and when it was retrieved.</sub></p>
+      <a href="https://github.com/demonstrikkk/temporal-evidence-engine"><strong>Explore Afterfact ↗</strong></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧵 WarpTrace</h3>
+      <strong>GPU regressions, investigated with evidence.</strong>
+      <p>A multi-agent incident pipeline for PyTorch: collect evidence, run a three-specialist debate, propose a minimal patch, verify it on an isolated copy, then stop at a human gate before promotion.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Focus-GPU_Incidents-2F81F7?style=flat-square"/>
+        <img src="https://img.shields.io/badge/Verification-Multi_Seed-238636?style=flat-square"/>
+      </p>
+      <p><sub>The checked-in demo drops from ~5,532 to ~2,575 samples/s. The verified one-line fix measured 8,820 samples/s.</sub></p>
+      <a href="https://github.com/demonstrikkk/wraptrace"><strong>Explore WarpTrace ↗</strong></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3>🧌 DataGoblin</h3>
       <strong>From a question to an evidence-backed dataset.</strong>
       <p>Turn natural-language research requests into a traceable data-collection workflow: discover sources, crawl pages, extract structured fields, validate them, and preserve the exact evidence behind each value.</p>
@@ -87,32 +111,6 @@ Lately, my work has been moving across four connected areas:
       </p>
       <p><sub>Current engineering focus: routing, model integration, evidence flow, and explicit handling when a model is not connected.</sub></p>
       <a href="https://github.com/demonstrikkk/SATIQ"><strong>Explore repository ↗</strong></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>👁️ Gods-Eye OS</h3>
-      <strong>A resilient intelligence aggregation experience.</strong>
-      <p>Exploring how fragmented information sources can be brought together through robust ingestion, fault-tolerant integrations, and a clear user-facing interface.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Focus-Information_Aggregation-2F81F7?style=flat-square"/>
-        <img src="https://img.shields.io/badge/Engineering-Resilience-238636?style=flat-square"/>
-      </p>
-      <p><sub>The core source repository is private; the public-facing project page is available below.</sub></p>
-      <a href="https://github.com/demonstrikkk/gods-eye-os-landing"><strong>View project page ↗</strong></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🍯 HoneyBadger</h3>
-      <strong>Real-time, agentic scam mitigation.</strong>
-      <p>A real-time conversational system built around live audio workflows, WebRTC, asynchronous backend services, and agent orchestration. The goal is to detect and engage suspicious interactions while tracking conversational state.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Focus-Scam_Mitigation-F59E0B?style=flat-square"/>
-        <img src="https://img.shields.io/badge/Mode-Real_Time-238636?style=flat-square"/>
-      </p>
-      <p><sub>The frontend repository is named HoneyCatcher; the backend repository is HoneyBadger.</sub></p>
-      <a href="https://github.com/demonstrikkk/HoneyCatcher"><strong>Frontend ↗</strong></a>
-      &nbsp;·&nbsp;
-      <a href="https://github.com/demonstrikkk/honeybadger-backend"><strong>Backend ↗</strong></a>
     </td>
   </tr>
 </table>
